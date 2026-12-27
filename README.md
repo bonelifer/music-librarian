@@ -6,6 +6,8 @@ want, and it writes only the genre tag into the files. Other pages list every
 tag field in the library (removing the ones you don't want, with undo) and
 fill missing lyrics from LRCLIB.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 It was called genre-review until 11/16/2026. An existing `genre-review.db`
 in the state folder is renamed to `music-librarian.db` on first start, so
 nothing is lost.
